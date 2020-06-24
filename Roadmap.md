@@ -29,6 +29,7 @@
 
 **Others**
 
+* Migrate to CDCC ()
 * Look at other projects who work with Dataverse metadata: improves tool quality ()
 * Look at other projects who use pyDataverse: improves tool quality ()
 * Setup API Tests and Test-Environment ()
