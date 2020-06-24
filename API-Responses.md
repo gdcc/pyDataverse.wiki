@@ -79,3 +79,11 @@ Input: pid, major
 ### Get Dataverse Role
 
 ### Delete Dataverse Role
+
+## Search API
+
+## Data Access API
+
+## Metrics API
+
+## SWORD API
