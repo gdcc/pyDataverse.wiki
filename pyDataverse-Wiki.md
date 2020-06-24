@@ -1,3 +1,49 @@
+## API Changes for past Dataverse Releases:
 
+**4.15.1**
 
-[Dataverse Releases]()
+* An API for editing variable metadata https://github.com/IQSS/dataverse/pull/5971
+
+**4.15**
+
+* A new API to load language packs in support of internationalization https://github.com/IQSS/dataverse/issues/5806
+
+**4.13**
+
+* A new API for file level metadata edits https://github.com/IQSS/dataverse/issues/5674 revert api change https://github.com/IQSS/dataverse/issues/5724
+
+**4.12**
+
+* add User management api.
+
+**4.10**
+
+* enable access request wurde hinzugefügt
+  * http://guides.dataverse.org/en/4.18.1/api/dataaccess.html#allow-access-requests
+  * It's not new. It looks like it was added in Dataverse 4.10 around this time last year in https://github.com/IQSS/dataverse/pull/5309
+
+**4.9.3**
+
+* locks endpoint wurde hinzugefügt
+
+**4.9.2**
+
+* New APIs will allow datasets with existing DOIs to be imported into Dataverse.
+
+**4.8.6**
+
+* New API: Add api end point to move datasets. Terms of use for Native API
+
+**4.8.4**
+
+* ??downloading of dataset metadata in schema.org format??
+
+**4.8**
+
+* Submit for review API endpoint. Return to author API endpoint.
+* Restrict file API endpoint. https://github.com/IQSS/dataverse/pull/3967
+
+**4.7.1**
+
+* Open search API to not require an API key.
+* Add Department as a dataverse category.
