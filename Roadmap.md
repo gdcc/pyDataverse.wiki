@@ -24,12 +24,15 @@
 
 * Import Dataset with DOI ()
 * Lock Dataset ()
+* Re-factor internal data structure of DVObject ()
+* Do not allow overwrite of some class attributes ()
 
 **Others**
 
 * Look at other projects who work with Dataverse metadata: improves tool quality ()
 * Look at other projects who use pyDataverse: improves tool quality ()
 * Setup API Tests and Test-Environment ()
+* Visualize work: Screencast, Flow-chart
 
 ### Medium
 
@@ -45,6 +48,7 @@
 * Connect Api() and DVObject() ()
 * API waiting time ()
 * Upload ZIP files ()
+* setup.py verbessern ()
 * Dataset ID 2 Dataset PID ()
 * Update Dataset Metadata ()
 * Performance Testing ()
@@ -71,6 +75,7 @@
 
 **Improvements**
 
+* Test file upload size ()
 * Ordered Dicts ()
 * Safety mechanism production instance ()
 * Get all Datafile Version ()
