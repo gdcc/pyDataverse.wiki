@@ -1,10 +1,10 @@
-
 ## Labels
+
 Color Palettes:
 * https://en.wikipedia.org/wiki/Web_colors
 * https://en.wikipedia.org/wiki/X11_color_names
 
-*Priority*
+### Priority
 
 Saturated, strong colors.
 
@@ -17,7 +17,7 @@ Saturated, strong colors.
 * prio:low
   * Color: #43CD80
 
-*Status*
+### Status
 
 Review in violett tones.
 
@@ -43,7 +43,8 @@ Review in violett tones.
   * Color: #555555
 * status:blocked
   * Color: #FF8C00
-*Info*
+
+### Info
 
 Light blue tones.
 
@@ -52,7 +53,7 @@ Light blue tones.
 * info:help wanted
   * Color: #b0c4de
 
-*Module*
+### Module
 
 Soft pastell tones, which contrast from the rest of the colors.
 
@@ -67,7 +68,7 @@ Soft pastell tones, which contrast from the rest of the colors.
 * module:docs
   * Color: #556b2f
 
-*Type*
+### Type
 
 * type:bug
   * Color: #CD0000
