@@ -12,7 +12,7 @@
 
 * Bug Fixes
 * Mapping DSpace: big impact ([]())
-* Mapping Dataverse Download: it's easy, and closes the data cycle ([]())
+* Mapping Dataverse Download: it's easy, and closes the data cycle ([#16](https://github.com/AUSSDA/pyDataverse/issues/16))
 * Logging: improves tool quality ([]())
 * Exception Handling: improves tool quality ([]())
 * Re-Factor Exception Handling ([]())
@@ -46,6 +46,7 @@
 
 **Improvements**
 
+* Check all API requests of Datasets for identifier compatibility ([#17](https://github.com/AUSSDA/pyDataverse/issues/17))
 * Connect Api() and DVObject() ([]())
 * API waiting time ([]())
 * Upload ZIP files ([]())
@@ -58,8 +59,11 @@
 * Validate Directory- and Filenames for OS compatibility ([]())
 * Clean Strings ([]())
 * Add Dataset Draft to Download [#42](https://github.com/AUSSDA/pyDataverse/issues/42)
+* Get DOI for Repo ([#25](https://github.com/AUSSDA/pyDataverse/issues/25))
 
 **Others**
+
+* Add to jenkins.dataverse.org ([#6](https://github.com/AUSSDA/pyDataverse/issues/6))
 
 ### Low
 
@@ -69,7 +73,7 @@
 * SQLAlchemy Connector ([]())
 * OAI PMH Connector ([]())
 * Integrate Pandas: not sure, if this is really worth it ([]())
-* Mapping CSV: cause of existing templates ([]())
+* Mapping CSV: cause of existing templates ([#11](https://github.com/AUSSDA/pyDataverse/issues/11))
 * OAISTree: BagIt is more relevant, and AUSSDA use-cases are closed ([]())
 * Mapping DDI XML: DANS ddi converter solved this problem ([]())
 * ALMA ([]())
@@ -77,6 +81,7 @@
 
 **Improvements**
 
+* Return a pyDataverse object from an API requests ([#9](https://github.com/AUSSDA/pyDataverse/issues/9))
 * Test file upload size ([]())
 * Ordered Dicts ([]())
 * Safety mechanism production instance ([]())
