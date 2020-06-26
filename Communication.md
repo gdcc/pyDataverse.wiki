@@ -1,0 +1,55 @@
+## Metrics
+
+* more than XXX Dataverses created
+* more than XXX Datasets created
+* more than XXX Datafiles uploaded
+* PIPy: https://packaging.python.org/guides/analyzing-pypi-package-downloads/
+* GitHub (24. 6. 2020)
+  * Stars: 13 (https://github.com/AUSSDA/pyDataverse/stargazers)
+  * Open Issues/PRs: 17
+  * Forks: 9 (https://github.com/AUSSDA/pyDataverse/network/members)
+  * Dependents: 6 (https://github.com/AUSSDA/pyDataverse/network/dependents?package_id=UGFja2FnZS00MTQ4MzUzNjQ%3D)
+
+## Related Materials
+
+* Documentation: https://pydataverse.readthedocs.io/en/latest/
+* Coveralls.io: https://coveralls.io/github/AUSSDA/pyDataverse
+* PyPI: https://pypi.org/project/pyDataverse/
+* Templates: https://github.com/AUSSDA/pyDataverse_templates
+* Jupyter Notebook from European Dataverse Workshop @ Tromso
+  * https://github.com/AUSSDA/pyDataverse_demo_tromso
+
+## Textes
+
+### Title
+
+`pyDataverse`
+
+### Subtitle
+
+`The Python module for Dataverse - work with Dataverse (meta)data and access the API.`
+
+### Short Description
+
+`pyDataverse is an open source Python module for Dataverse. It helps working with Dataverse's metadata and its API.`
+
+### Long Description
+
+`pyDataverse is an open source Python module for Dataverse. The Api module allows to easily access the Dataverse API. The models module offers functionality for Dataverses data types (Dataverse, Dataset and Datafile), like import, export and to manipulate the metadata. Both together help to migrate data from and into Dataverse and connect other (micro)services with it.`
+
+## Channels
+
+* Twitter @stefankasberger
+* IQSS
+  * Dataverse Community User Google Group
+  * IRC
+  * Dataverse User Mailinglist
+* University of Vienna
+  * UB Newsletter
+  * AUSSDA Blog
+* SSHOC
+  * Blog
+  * Basecamp
+* CESSDA
+  * TWG
+* Dataverse DE Group
