@@ -57,6 +57,7 @@
 * Update metadata attribte ()
 * Validate Directory- and Filenames for OS compatibility ()
 * Clean Strings ()
+* Add Dataset Draft to Download (https://github.com/AUSSDA/pyDataverse/issues/42)
 
 **Others**
 
