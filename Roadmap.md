@@ -21,7 +21,7 @@
 * metadata data model: Dataverse, Dataset, Datafile
 * connectors: Dataverse Upload JSON, Dataverse Download JSON, CSV, DDI XML, GESIS DSpace JSON, BagIt etc.
 
-Future:
+**Future**
 
 * pipeline
 * oaistree
