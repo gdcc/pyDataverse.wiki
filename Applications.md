@@ -1,0 +1,79 @@
+## Migration: EASY to Dataverse (DANS)
+
+Mass migration of metadata of around 50.000 Datasets from old EASY system to new Dataverse instance.
+
+*Media*
+
+* https://twitter.com/4tykhonov/status/1232284931595874304
+* https://twitter.com/4tykhonov/status/1232276978021126144
+* https://twitter.com/4tykhonov/status/1273293029525381120
+
+## Migration: GfK Project (AUSSDA)
+
+Mass import of around 7.000 Datasets and 8.000 Datafiles from a digitalisation project. So far 100 Datafiles and 88 Datasets (27.3.2020) have been imported
+
+*Media*
+
+* https://aussda.at/neuigkeiten-details/news/erste-88-studien-des-gfk-austria-archivs-veroeffentlicht
+* https://aussda.at/en/news-details/news/first-88-studies-from-the-gfk-austria-archive-published
+* https://aussda.at/neuigkeiten-details/news/aussda-mehr-als-ein-digitales-archiv
+* https://aussda.at/en/news-details/news/aussda-more-than-a-digital-archive
+* https://twitter.com/TheAUSSDA/status/1215554333846179841
+* https://twitter.com/TheAUSSDA/status/1215555677416017920
+* https://twitter.com/TheAUSSDA/status/1215287986205663234
+* https://twitter.com/TheAUSSDA/status/1215263727945207809
+* https://twitter.com/TheAUSSDA/status/1215269123502092291
+* https://twitter.com/laurenzennser/status/1215640864631988224
+
+## Migration: NESSTAR to Dataverse (AUSSDA)
+
+Migration of the whole NESSTAR instance into Dataverse. It consists of 581 Datasets and 1654 Datafiles.
+
+## Migration: GESIS DSpace to Dataverse (AUSSDA)
+
+Migrate 26 Datasets and 134 Datafiles from GESIS DSpace to Dataverse.
+
+## Jenkins Tests
+
+* Generate data necessary for integrity tests with Jenkins and Selenium (AUSSDA).
+* Upload test data for software development tests (IQSS).
+
+## DDI Converter (DANS)
+
+Microservice to convert DDI XML into Dataverse JSON. Is part of SSHOC.
+
+*Code*
+
+* https://github.com/Dans-labs/ddi-converter-tool
+* https://github.com/ekoi/ddi-converter-tool
+
+## ADA Tool
+
+*Code*
+
+* https://github.com/ADA-ANU/METABASE-to-Twitter-updates
+
+## OpenForestData
+
+* https://openforestdata.pl/
+* TODO: Anfragen wegen Infos
+
+*Media*
+
+* https://twitter.com/taniaschlatter/status/1273990402069200899
+* https://twitter.com/GenevievMichaud/status/1273989124861636608
+
+## CoronaWhy
+
+*Code*
+
+* https://github.com/mpons/coronawhy-github-dasaset-finder/blob/master/github-links.ipynb
+* https://github.com/CoronaWhy/dataverse-integrations/blob/master/github-dataset-uploader/github-dataset-uploader.ipynb
+* https://github.com/CoronaWhy/dataverse-integrations/blob/master/simple-upload/simple-upload.ipynb
+* https://github.com/CoronaWhy/dataverse-integrations/blob/master/syncDataverse/crawler-start.py
+* https://github.com/CoronaWhy/dataverse-integrations/blob/master/syncDataverse/syncdataverse.py
+
+*Media*
+
+* Talk Slava https://www.youtube.com/watch?v=9SvZleFO_Tk&list=LLUepobg2beeoAhQ6c4wjOUw&index=2
+  * Slides: https://docs.google.com/presentation/d/1g5Gu_RbA0Zns-Suz_Ql8TO1zwxi6PA7yOp3281TEOlA/edit#slide=id.p
