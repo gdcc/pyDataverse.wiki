@@ -77,3 +77,5 @@ Possible activities
 * Code-Sprint / Hackathon
 * Present: Conferences, other CESSDA Service Providers
 * Webinar
+* GUI
+* Database Connectors: SQLAlchemy, OAI-PMH
