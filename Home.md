@@ -1,4 +1,1 @@
-
-
-[Dataverse Releases]()
-
+More infos see in the sidebar.
