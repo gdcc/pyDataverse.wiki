@@ -1,5 +1,3 @@
-## Strategy
-
 ## 2020
 
 ### Goals
