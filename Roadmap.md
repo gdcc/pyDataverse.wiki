@@ -44,12 +44,15 @@
 * upload data and metadata automatically
 
 **Funding**
+
 Income streams
+
 * data migrations: 
   * from Nesstar to Dataverse
   * from DSpace to Dataverse
 
 Possible Sources:
+
 * EU projects
 * Instutitions: IQSS, ODUM, DANS, CDCC??
 
