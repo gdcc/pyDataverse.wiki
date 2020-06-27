@@ -1,3 +1,4 @@
+- [Roadmap](https://github.com/AUSSDA/pyDataverse/wiki/Roadmap)
 - [Releases]()
   - [v0.3.0]()
 - [Documentation](https://github.com/AUSSDA/pyDataverse/wiki/Documentation)
@@ -7,7 +8,6 @@
     - [API Responses](https://github.com/AUSSDA/pyDataverse/wiki/API-Responses)
   - [Applications](https://github.com/AUSSDA/pyDataverse/wiki/Applications)
   - [Media](https://github.com/AUSSDA/pyDataverse/wiki/Media)
-- [Roadmap](https://github.com/AUSSDA/pyDataverse/wiki/Roadmap)
-- [Comms](https://github.com/AUSSDA/pyDataverse/wiki/Communication)
 - [Strategy](https://github.com/AUSSDA/pyDataverse/wiki/Strategy)
+- [Comms](https://github.com/AUSSDA/pyDataverse/wiki/Communication)
 
