@@ -22,6 +22,7 @@
 * connectors: Dataverse Upload JSON, Dataverse Download JSON, CSV, DDI XML, GESIS DSpace JSON, BagIt etc.
 
 Future:
+
 * pipeline
 * oaistree
 * pdvtree
@@ -52,16 +53,6 @@ Possible Sources:
 * EU projects
 * Instutitions: IQSS, ODUM, DANS, CDCC??
 
-## Future
-
-Possible activities
-
-* Write paper about pyDataverse
-* Collect and share information about usage of module: screenshots, stories, use-cases.
-* Code-Sprint / Hackathon
-* Present: Conferences, other CESSDA Service Providers
-* Webinar
-
 ## 2020
 
 ### Goals
@@ -76,3 +67,13 @@ Possible activities
 * Microservice: Test and vallidate data submissions
 * Microservice: Test prepared data before data access on Dataverse and preservation
 * Microservice: Alternatives Frontend: Daten via pyDataverse von Instanz holen und anders aufbereiten.
+
+## Future
+
+Possible activities
+
+* Write paper about pyDataverse
+* Collect and share information about usage of module: screenshots, stories, use-cases.
+* Code-Sprint / Hackathon
+* Present: Conferences, other CESSDA Service Providers
+* Webinar
