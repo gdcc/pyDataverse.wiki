@@ -12,9 +12,7 @@
 
 ## Names
 
-The release names are always names of female austrian researchers.
-
-[List](https://austria-forum.org/af/Unterrichtsmaterialien/Themenlisten/%C3%96sterreichische_Wissenschaftlerinnen)
+The release names are always names of female austrian researchers ([List](https://austria-forum.org/af/Unterrichtsmaterialien/Themenlisten/%C3%96sterreichische_Wissenschaftlerinnen)).
 
 * Marie Jahoda [Bio](https://de.wikipedia.org/wiki/Marie_Jahoda)
 * Helga Nowotny [Bio](https://austria-forum.org/af/AustriaWiki/Helga_Nowotny)
