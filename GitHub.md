@@ -6,6 +6,8 @@ Color Palettes:
 
 ### Priority
 
+Sets the priority of the issue. This does not automatically mean, the highest must be done for the next release, but gives a good advice on how to plan the next releases.
+
 Saturated, strong colors.
 
 * prio:asap
@@ -19,7 +21,7 @@ Saturated, strong colors.
 
 ### Status
 
-Review in violett tones.
+Sets the status of the issue in the GitHub workflow. Review labels are in violet tones.
 
 * status:confirmed: confirmed as valid issue and will be moved forward.
   * Color: #98FB98
@@ -46,7 +48,7 @@ Review in violett tones.
 
 ### Info
 
-Light blue tones.
+Sets additional information. Light blue tones.
 
 * info:good first issue
   * Color: #AFEEEE
@@ -55,7 +57,7 @@ Light blue tones.
 
 ### Module
 
-Soft pastell tones, which contrast from the rest of the colors.
+One for each pyDataverse module. Soft pastel tones, which contrast from the rest of the colors.
 
 * module:api
   * Color: #fa8072
@@ -69,6 +71,8 @@ Soft pastell tones, which contrast from the rest of the colors.
   * Color: #556b2f
 
 ### Type
+
+Sets the issue type.
 
 * type:bug
   * Color: #CD0000
