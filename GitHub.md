@@ -1,5 +1,7 @@
 ## Labels
 
+[pyDataverse - Labels](https://github.com/AUSSDA/pyDataverse/labels)
+
 Color Palettes:
 * https://en.wikipedia.org/wiki/Web_colors
 * https://en.wikipedia.org/wiki/X11_color_names
@@ -91,4 +93,8 @@ Sets the issue type.
 
 ## Issues
 
+[pyDataverse - Issues](https://github.com/AUSSDA/pyDataverse/issues)
+
 ## Pull Requests
+
+[pyDataverse - Pulls](https://github.com/AUSSDA/pyDataverse/pulls)
