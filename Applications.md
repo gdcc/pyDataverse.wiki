@@ -29,6 +29,11 @@ Mass import of around 7.000 Datasets and 8.000 Datafiles from a digitalisation p
 
 Migration of the whole NESSTAR instance into Dataverse. It consists of 581 Datasets and 1654 Datafiles.
 
+*Media*
+
+* https://aussda.at/neuigkeiten-details/news/565-neuigkeiten-im-aussda-dataverse
+* https://aussda.at/en/news-details/news/565-new-datasets-in-aussda-dataverse
+
 ## Migration: GESIS DSpace to Dataverse (AUSSDA)
 
 Migrate 26 Datasets and 134 Datafiles from GESIS DSpace to Dataverse.
