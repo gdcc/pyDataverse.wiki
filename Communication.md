@@ -29,6 +29,7 @@ pyDataverse
 
 * The Python module for Dataverse - work with Dataverses (meta)data and access its API's.
 * A Python module for Dataverses API's and its data types
+* PyDataverse helps to easily work with Dataverses API's and data types
 
 ### Short Description
 
