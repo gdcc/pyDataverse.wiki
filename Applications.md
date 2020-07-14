@@ -43,6 +43,15 @@ Migrate 26 Datasets and 134 Datafiles from GESIS DSpace to Dataverse.
 * Generate data necessary for integrity tests with Jenkins and Selenium (AUSSDA).
 * Upload test data for software development tests (IQSS).
 
+## Migration: Aaron Curtis
+
+* Thanks for the replies, all. I ended up writing a python script using pydataverse which: 
+  * extracts the DOI from the PDF
+  * queries doi.org to get the author, title, etc.
+  * translates those fields into dataverse native metadata
+  * uploads using the API
+* https://groups.google.com/d/msg/dataverse-community/hmPDME1JZeI/Vlv4j2GDBgAJ
+
 ## DDI Converter (DANS)
 
 Microservice to convert DDI XML into Dataverse JSON. Is part of SSHOC.
