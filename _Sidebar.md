@@ -4,7 +4,6 @@
 - [Documentation](https://github.com/AUSSDA/pyDataverse/wiki/Documentation)
   - [Pages](https://github.com/AUSSDA/pyDataverse/wiki/Pages)
   - [GitHub](https://github.com/AUSSDA/pyDataverse/wiki/GitHub)
-  - [Related Materials](https://github.com/AUSSDA/pyDataverse/wiki/Related-Materials)
   - [API](https://github.com/AUSSDA/pyDataverse/wiki/Dataverse-Releases)
     - [API Responses](https://github.com/AUSSDA/pyDataverse/wiki/API-Responses)
   - [Applications](https://github.com/AUSSDA/pyDataverse/wiki/Applications)
