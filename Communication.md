@@ -37,7 +37,7 @@ pyDataverse is an open source Python module for Dataverse. It helps working with
 
 ### Long Description
 
-pyDataverse is an open source Python module for [Dataverse](https://dataverse.org/). The `api` module allows easy access of the Dataverse API's. The `models` module helps with Dataverses own data types (Dataverse, Dataset and Datafile), for tasks such as metadata importing, exporting and manipulation. Both together help to migrate data from and to Dataverse and connect other (micro)services with it.
+pyDataverse is an open source Python module for [Dataverse](https://dataverse.org/). The `api` module allows easy access of the Dataverse API's. The `models` module helps with Dataverses own data types (Dataverse, Dataset and Datafile), for tasks such as metadata import, export and manipulation. Both together help to migrate data from and to Dataverse and connect other (micro)services with it.
 
 ### Acronym
 
