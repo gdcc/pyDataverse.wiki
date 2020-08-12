@@ -9,5 +9,5 @@
   - [Applications](https://github.com/AUSSDA/pyDataverse/wiki/Applications)
   - [Media](https://github.com/AUSSDA/pyDataverse/wiki/Media)
 - [Strategy](https://github.com/AUSSDA/pyDataverse/wiki/Strategy)
-- [Communicationhttps://github.com/AUSSDA/pyDataverse/wiki/Communication)
+- [Communication](https://github.com/AUSSDA/pyDataverse/wiki/Communication)
 
