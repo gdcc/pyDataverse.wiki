@@ -1,5 +1,9 @@
 ## API Changes for past Dataverse Releases:
 
+**4.20**
+
+* New APIs for Role Management and Dataset size have been added. Previously, managing roles at the Dataset and Datafile level was only possible through the UI. API users can now also retrieve the size of a Dataset through an API call, with specific parameters depending on the type of information needed.
+
 **4.15.1**
 
 * An API for editing variable metadata https://github.com/IQSS/dataverse/pull/5971
