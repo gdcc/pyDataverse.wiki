@@ -1,5 +1,9 @@
 ## API Changes for past Dataverse Releases:
 
+**5.3**
+
+* Get User information endpoint ([docs](https://guides.dataverse.org/en/latest/api/native-api.html#get-user-information-in-json-format))
+
 **4.20**
 
 * New APIs for Role Management and Dataset size have been added. Previously, managing roles at the Dataset and Datafile level was only possible through the UI. API users can now also retrieve the size of a Dataset through an API call, with specific parameters depending on the type of information needed.
