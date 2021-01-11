@@ -3,6 +3,8 @@
 **5.3**
 
 * Get User information endpoint ([docs](https://guides.dataverse.org/en/latest/api/native-api.html#get-user-information-in-json-format))
+* Upload auxiliary files ([docs](https://github.com/IQSS/dataverse/pull/7350))
+* Banner ([docs](https://github.com/IQSS/dataverse/pull/7434))
 
 **4.20**
 
