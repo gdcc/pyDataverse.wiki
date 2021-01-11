@@ -1,1 +1,1 @@
-More infos see in the sidebar.
+This is the pyDataverse Wiki. Here you can find additional information. The idea is, to migrate this into the official documentation at [Read the Docs](https://pydataverse.readthedocs.io/).
