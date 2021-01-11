@@ -2,9 +2,23 @@
 
 **5.3**
 
-* Get User information endpoint ([docs](https://guides.dataverse.org/en/latest/api/native-api.html#get-user-information-in-json-format))
+* Get user information endpoint ([docs](https://guides.dataverse.org/en/latest/api/native-api.html#get-user-information-in-json-format))
 * Upload auxiliary files ([docs](https://github.com/IQSS/dataverse/pull/7350))
 * Banner ([docs](https://github.com/IQSS/dataverse/pull/7434))
+
+**5.2**
+
+* Get user by token ([docs](https://github.com/IQSS/dataverse/pull/7345))
+
+**5.1**
+
+* Dataset-specific stores / Solr Search Index ([docs](https://guides.dataverse.org/en/5.1/admin/solr-search-index.html)
+* Solr-Database syncing ([docs](https://github.com/IQSS/dataverse/pull/7211))
+
+**5.0**
+
+* Download all files of a Dataset directly ([docs](https://github.com/IQSS/dataverse/pull/6909), [docs](https://github.com/IQSS/dataverse/issues/6262), [PR#7086](https://github.com/IQSS/dataverse/pull/7086))
+* Administrators can now link harvested datasets using an API. ([PR #6935](https://github.com/IQSS/dataverse/pull/6935))
 
 **4.20**
 
