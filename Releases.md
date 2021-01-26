@@ -1,15 +1,3 @@
-### Release Notes
-
-* Impact on users/personas/use-cases
-  * what does it help with
-* Bug Fixes
-* Features
-* Improvements
-* Release Name
-* Thanks
-* point out major changes.
-* show the strength with some every-day use-cases.
-
 ## Names
 
 The release names are always names of female austrian researchers ([List](https://austria-forum.org/af/Unterrichtsmaterialien/Themenlisten/%C3%96sterreichische_Wissenschaftlerinnen)).
