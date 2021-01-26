@@ -17,7 +17,6 @@ The release names are always names of female austrian researchers ([List](https:
 * Olga Taussky-Todd (Arkadenhof)
 * Grete Mostny-Glaser (Arkadenhof)
 * Berta Karlik (Arkadenhof)
-* Ruth Wodak (von Julian) [Bio](https://de.wikipedia.org/wiki/Ruth_Wodak)
 * Charlotte Bühler (von Annika) [Bio](https://de.wikipedia.org/wiki/Charlotte_B%C3%BChler)
 * Anna Freud [Bio](https://austria-forum.org/af/Biographien/Freud%2C_Anna)
 * Dora Brücke-Teleky [Bio](https://austria-forum.org/af/AustriaWiki/Dora_Br%C3%BCcke-Teleky)
@@ -26,5 +25,6 @@ The release names are always names of female austrian researchers ([List](https:
 
 **DONE**
 
+* v0.3.0 Ruth Wodak [Bio](https://de.wikipedia.org/wiki/Ruth_Wodak)
 * v0.2.0 Ida Pfeiffer [Bio](https://austria-forum.org/af/Biographien/Pfeiffer%2C_Ida)
 * v0.1.0 Marietta Blau [Bio](https://austria-forum.org/af/Biographien/Blau%2C_Marietta)
