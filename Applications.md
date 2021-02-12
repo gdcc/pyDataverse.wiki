@@ -92,6 +92,10 @@ Microservice to convert DDI XML into Dataverse JSON. Is part of SSHOC.
 * Talk Slava https://www.youtube.com/watch?v=9SvZleFO_Tk&list=LLUepobg2beeoAhQ6c4wjOUw&index=2
   * Slides: https://docs.google.com/presentation/d/1g5Gu_RbA0Zns-Suz_Ql8TO1zwxi6PA7yOp3281TEOlA/edit#slide=id.p
 
+## Migration: University Utrecht
+
+Description: Used pyDataverse to upload around 500 Datasets from an Spreadsheet
+
 ## Others
 
 * [jggautier/dataverse-scripts](https://github.com/jggautier/dataverse-scripts)
