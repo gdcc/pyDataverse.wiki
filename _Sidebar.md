@@ -8,6 +8,5 @@
     - [API Responses](https://github.com/gdcc/pyDataverse/wiki/API-Responses)
   - [Applications](https://github.com/gdcc/pyDataverse/wiki/Applications)
   - [Media](https://github.com/gdcc/pyDataverse/wiki/Media)
-- [Strategy](https://github.com/gdcc/pyDataverse/wiki/Strategy)
-- [Communication](https://github.com/gdcc/pyDataverse/wiki/Communication)
+
 
