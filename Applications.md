@@ -10,7 +10,7 @@ Mass migration of metadata of around 50.000 Datasets from old EASY system to new
 
 ## Migration: GfK Project (AUSSDA)
 
-Mass import of around 7.000 Datasets and 8.000 Datafiles from a digitalisation project. So far 100 Datafiles and 88 Datasets (27.3.2020) have been imported
+A digitization project (paper to Dataverse), where we imported 100 Datafiles and 459 Datasets (12. 5. 2021). It is planed to import step-by-step around 7.000 Datasets and 8.000 Datafiles.
 
 *Media*
 
