@@ -1,5 +1,9 @@
 ## API Changes for past Dataverse Releases:
 
+**5.4.1**
+
+Direct Upload API Now Available for Replacing Files [release](https://github.com/IQSS/dataverse/releases/tag/v5.4.1)
+
 **5.3**
 
 * Get user information endpoint ([docs](https://guides.dataverse.org/en/latest/api/native-api.html#get-user-information-in-json-format))
