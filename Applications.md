@@ -77,6 +77,12 @@ Microservice to convert DDI XML into Dataverse JSON. Is part of SSHOC.
 * https://twitter.com/taniaschlatter/status/1273990402069200899
 * https://twitter.com/GenevievMichaud/status/1273989124861636608
 
+## CoRe2
+
+Matthew Dunlap said, it is used in their work.
+
+[Dataverse Toolbox](https://github.com/OdumInstitute/dataverse-toolbox)
+
 ## CoronaWhy
 
 *Code*
