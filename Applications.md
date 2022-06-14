@@ -52,6 +52,10 @@ Migrate 26 Datasets and 134 Datafiles from GESIS DSpace to Dataverse.
   * uploads using the API
 * https://groups.google.com/d/msg/dataverse-community/hmPDME1JZeI/Vlv4j2GDBgAJ
 
+## Dataverse
+
+Uses it for the GitHub Actions integration.
+
 ## DDI Converter (DANS)
 
 Microservice to convert DDI XML into Dataverse JSON. Is part of SSHOC.
