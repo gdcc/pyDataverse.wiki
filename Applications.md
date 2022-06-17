@@ -52,6 +52,10 @@ Migrate 26 Datasets and 134 Datafiles from GESIS DSpace to Dataverse.
   * uploads using the API
 * https://groups.google.com/d/msg/dataverse-community/hmPDME1JZeI/Vlv4j2GDBgAJ
 
+## pyDaRUS
+
+[GitHub](https://github.com/JR-1991/pyDaRUS)
+
 ## Dataverse.jl
 
 Julia Language 
