@@ -1,3 +1,5 @@
+[GitHub Dependants]()
+
 ## Migration: EASY to Dataverse (DANS)
 
 Mass migration of metadata of around 50.000 Datasets from old EASY system to new Dataverse instance.
@@ -52,9 +54,45 @@ Migrate 26 Datasets and 134 Datafiles from GESIS DSpace to Dataverse.
   * uploads using the API
 * https://groups.google.com/d/msg/dataverse-community/hmPDME1JZeI/Vlv4j2GDBgAJ
 
+## Scripts
+
+* [AronRynkiewicz/dataverse_tools](https://github.com/AronRynkiewicz/dataverse_tools)
+* [Clight180/ECE-228-Project_Team22](https://github.com/Clight180/ECE-228-Project_Team22)
+
+## Dataverse Metrics Harvester
+
+[GitHub](https://github.com/JoaoMFCardoso/trr170)
+
+## openDP
+
+[GitHub](https://github.com/opendp/dpcreator)
+
+## Synapse
+
+[GitHub](https://github.com/cnap-cobre/synapse-globus)
+
 ## pyDaRUS
 
-[GitHub](https://github.com/JR-1991/pyDaRUS)
+[GitHub - pyDaRUS](https://github.com/JR-1991/pyDaRUS)
+[GitHub - darus data download](https://github.com/iswunistuttgart/darus_data_download)
+
+
+## PyEnzyme
+
+[GitHub](https://github.com/EnzymeML/PyEnzyme)
+
+## dvpipe
+
+[GitHub](https://github.com/toltec-astro/dvpipe)
+
+## DANS AI Service
+
+[GitHub](https://github.com/ekoi/dans-AI-service)
+
+## SEMAF @ DANS
+
+* [GitHub - SEMAF Microservice](https://github.com/Dans-labs/semaf-service)
+* [GitHub - SEMAF client](https://github.com/Dans-labs/semaf-client)
 
 ## Dataverse.jl
 
@@ -65,6 +103,16 @@ https://github.com/gaelforget/Dataverse.jl
 ## Dataverse
 
 Uses it for the GitHub Actions integration.
+
+## Metabase to Twitter
+
+[GitHub](https://github.com/ADA-ANU/METABASE-to-Twitter-updates)
+
+## dvcli
+
+Dataverse CLI tools
+
+[GitHub](https://github.com/gdcc/dvcli)
 
 ## DDI Converter (DANS)
 
@@ -84,6 +132,7 @@ Microservice to convert DDI XML into Dataverse JSON. Is part of SSHOC.
 ## OpenForestData
 
 * https://openforestdata.pl/
+* https://github.com/OpenForestData/FiveStarDataverse
 * TODO: Anfragen wegen Infos
 
 *Media*
